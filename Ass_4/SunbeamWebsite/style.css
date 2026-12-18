@@ -1,0 +1,120 @@
+
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header Styling */
+
+header {
+    background-color: #123b65;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Navbar Styling */
+
+.navbar {
+    background-color: #092744 !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 8px;
+}
+
+.nav-link:hover {
+    color: #ffcc00 !important;
+}
+
+/* Home Page Banner */
+
+.hero {
+    background-color: #dcecff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    color: #123b65;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* Section Headings */
+
+.section-title {
+    color: #123b65;
+    font-weight: bold;
+}
+
+/* Course Cards */
+
+.course-card {
+    height: 100%;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Forms */
+
+.form-card {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Footer */
+
+footer {
+    background-color: #092744;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* Responsive Styling */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .hero {
+        padding: 45px 15px;
+    }
+}
